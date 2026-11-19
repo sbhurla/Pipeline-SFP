@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>変更の反映方法を選択してください：「ポイント・イン・タイム」または「環境同期」を選択すると、ソースブランチから直接データを取得し、コンフリクトの解決を最小限に抑えることができます。「クラシックプロモート」を選択すると、個々の機能ブランチを順次マージします。</help>
+    <label><!-- Promotion Method --></label>
+    <name>copado__Promotion_Method__c</name>
+    <picklistValues>
+        <masterLabel>Classic Promotion</masterLabel>
+        <translation>クラシックプロモーション</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Environment Sync</masterLabel>
+        <translation>環境同期</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Point In Time Promotion</masterLabel>
+        <translation>ポイントインタイムのプロモーション</translation>
+    </picklistValues>
+</CustomFieldTranslation>

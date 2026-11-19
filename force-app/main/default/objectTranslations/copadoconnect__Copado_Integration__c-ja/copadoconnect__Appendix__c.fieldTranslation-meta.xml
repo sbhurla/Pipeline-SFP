@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>JIRA/ADOとSalesforceの間で1つから複数のプロジェクトのマッピングを作成する際は、
+ 同じプロジェクトキーの下にある各Copado Integrationレコードに対して一意のテキスト値を指定して、
+ この項目をご利用ください。これは、プロバイダーとしてJIRA/ADOを使用する場合にのみ使用されます。</help>
+    <label><!-- Appendix --></label>
+    <name>copadoconnect__Appendix__c</name>
+</CustomFieldTranslation>
