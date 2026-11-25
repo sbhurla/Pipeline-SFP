@@ -8,6 +8,13 @@
         <value>1</value>
     </labels>
     <labels>
+        <fullName>Test_Demo3</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Test_Demo3</shortDescription>
+        <value>3</value>
+    </labels>
+    <labels>
         <fullName>sbhurla_dev1_agentforce_com</fullName>
         <language>en_US</language>
         <protected>true</protected>
