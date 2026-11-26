@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
     <labels>
+        <fullName>Dev2_semanticmerge</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dev2-semanticmerge</shortDescription>
+        <value>2</value>
+    </labels>
+    <labels>
         <fullName>sbhurla_dev1_agentforce_com</fullName>
         <language>en_US</language>
         <protected>true</protected>
