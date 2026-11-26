@@ -8,6 +8,13 @@
         <value>1</value>
     </labels>
     <labels>
+        <fullName>Dev2_semanticmerge</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dev2-semanticmerge</shortDescription>
+        <value>2</value>
+    </labels>
+    <labels>
         <fullName>Test_Demo1</fullName>
         <language>en_US</language>
         <protected>true</protected>
