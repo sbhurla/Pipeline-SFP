@@ -1,38 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
     <labels>
-        <fullName>Dev1_semanticmerge</fullName>
+        <fullName>Siri2</fullName>
         <language>en_US</language>
         <protected>true</protected>
-        <shortDescription>Dev1-semanticmerge</shortDescription>
-        <value>1</value>
-    </labels>
-    <labels>
-        <fullName>Dev2_semanticmerge</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Dev2-semanticmerge</shortDescription>
+        <shortDescription>Siri2</shortDescription>
         <value>2</value>
-    </labels>
-    <labels>
-        <fullName>Test_Demo1</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Test_Demo1</shortDescription>
-        <value>1</value>
-    </labels>
-    <labels>
-        <fullName>Test_Demo3</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Test_Demo3</shortDescription>
-        <value>3</value>
-    </labels>
-    <labels>
-        <fullName>sbhurla_dev1_agentforce_com</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Test_3</shortDescription>
-        <value>one</value>
     </labels>
 </CustomLabels>
