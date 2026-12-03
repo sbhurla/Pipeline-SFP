@@ -15,6 +15,13 @@
         <value>2</value>
     </labels>
     <labels>
+        <fullName>Portal</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Portal-updated-descripti-----on</shortDescription>
+        <value>2</value>
+    </labels>
+    <labels>
         <fullName>Test_Demo1</fullName>
         <language>en_US</language>
         <protected>true</protected>
