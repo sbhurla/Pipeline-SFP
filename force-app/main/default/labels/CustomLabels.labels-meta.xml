@@ -4,42 +4,21 @@
         <fullName>Dev1_semanticmerge</fullName>
         <language>en_US</language>
         <protected>true</protected>
-        <shortDescription>Dev1-semanticmerge</shortDescription>
+        <shortDescription>Dev1-semanticmerge-----updated</shortDescription>
         <value>1</value>
     </labels>
     <labels>
-        <fullName>Dev2_semanticmerge</fullName>
+        <fullName>Siri1</fullName>
         <language>en_US</language>
         <protected>true</protected>
-        <shortDescription>Dev2-semanticmerge</shortDescription>
-        <value>2</value>
-    </labels>
-    <labels>
-        <fullName>Portal</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Portal-updated-descripti-----on</shortDescription>
-        <value>2</value>
-    </labels>
-    <labels>
-        <fullName>Test_Demo1</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Test_Demo1</shortDescription>
+        <shortDescription>Siri1--updated</shortDescription>
         <value>1</value>
     </labels>
     <labels>
-        <fullName>Test_Demo3</fullName>
+        <fullName>Siri2</fullName>
         <language>en_US</language>
         <protected>true</protected>
-        <shortDescription>Test_Demo3</shortDescription>
-        <value>3</value>
-    </labels>
-    <labels>
-        <fullName>sbhurla_dev1_agentforce_com</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>Test_3</shortDescription>
-        <value>one</value>
+        <shortDescription>Siri-changed---updated</shortDescription>
+        <value>23</value>
     </labels>
 </CustomLabels>
