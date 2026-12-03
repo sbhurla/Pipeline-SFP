@@ -15,11 +15,18 @@
         <value>2</value>
     </labels>
     <labels>
+        <fullName>Siri1</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Siri1--updated</shortDescription>
+        <value>1</value>
+    </labels>
+    <labels>
         <fullName>Siri2</fullName>
         <language>en_US</language>
         <protected>true</protected>
-        <shortDescription>Siri2</shortDescription>
-        <value>2</value>
+        <shortDescription>Siri-changed---updated</shortDescription>
+        <value>23</value>
     </labels>
     <labels>
         <fullName>Test_Demo1</fullName>
