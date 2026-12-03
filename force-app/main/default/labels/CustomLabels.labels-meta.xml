@@ -8,6 +8,13 @@
         <value>1</value>
     </labels>
     <labels>
+        <fullName>Portal</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Portal-updated-descripti-----on</shortDescription>
+        <value>2</value>
+    </labels>
+    <labels>
         <fullName>Siri2</fullName>
         <language>en_US</language>
         <protected>true</protected>
