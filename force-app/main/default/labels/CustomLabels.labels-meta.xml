@@ -33,7 +33,7 @@
         <language>en_US</language>
         <protected>true</protected>
         <shortDescription>Support Email Test</shortDescription>
-        <value>support.dev@company.com</value>
+        <value>{!Environment.SupportEmail}</value>
     </labels>
     <labels>
         <fullName>Test_Demo1</fullName>
