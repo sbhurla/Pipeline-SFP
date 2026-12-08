@@ -29,6 +29,13 @@
         <value>23</value>
     </labels>
     <labels>
+        <fullName>Support_Email_Test</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Support Email Test</shortDescription>
+        <value>support.dev@company.com</value>
+    </labels>
+    <labels>
         <fullName>Test_Demo1</fullName>
         <language>en_US</language>
         <protected>true</protected>
