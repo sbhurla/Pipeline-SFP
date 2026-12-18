@@ -3,6 +3,11 @@
       xmlns:n1="http://www.w3.org/2001/XMLSchema-instance">
     <custom>true</custom>
     <description n1:nil="true" />
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Account.Age_Limit__c</field>
+        <readable>false</readable>
+    </fieldPermissions>
     <loginHours n1:nil="true" />
     <userLicense>Salesforce</userLicense>
     <userPermissions>
